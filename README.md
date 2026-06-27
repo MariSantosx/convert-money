@@ -3,8 +3,6 @@
 
 Conversor de moedas desenvolvido com HTML, CSS e JavaScript puro, com design dark e imersivo inspirado no universo de riqueza e poder.
 
-![Convert Money Preview](./assets/image.png)
-
 ## ✨ Funcionalidades
 
 - Conversão de **Real Brasileiro** para **Dólar Americano** e **Euro**
