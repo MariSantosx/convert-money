@@ -1,0 +1,118 @@
+
+ 
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    outline:none;
+    cursor: url("cursor\ \(1\).cur"), auto;
+
+
+ }
+ 
+ body{
+   background-image: url('image.png');
+    background-size: cover;      /* cobre a tela toda */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat; /* não repete */
+    min-height: 100vh;
+ /* centraliza o main */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+ }
+
+
+
+ main {
+    width: 375px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    margin: 0 auto;
+    padding: 44px 24px 23px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* espaço entre os elementos */
+}
+
+/* estiliza os selects e input */
+select, input {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 8px 12px;
+    width: 100%;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* tira a bagunça dos labels */
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+
+button {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+     cursor: url("cursor\ \(2\).cur"), auto;
+
+}
+
+button:hover {
+transform:scale(1.05);
+transition: 0.3s;
+box-shadow: 0 0 20px rgba(124, 58, 237, 0.8);
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 16px;
+}
+
+section div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+section img:not([alt="seta"]) {
+    width: 48px;
+    
+}
+
+img[alt="seta"] {
+    transform: rotate(-90deg); /* vira pra direita */
+}
+
+option {
+    background: #1a1a2e;
+    color: white;
+}
+
+#valor-de, #valor-para {
+    transition: all 0.4s ease;
+}
+
